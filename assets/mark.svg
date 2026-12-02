@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <style>
+    .line { stroke: #141414; }
+    .tip { stroke: #c80815; }
+    @media (prefers-color-scheme: dark) {
+      .line { stroke: #f5f5f5; }
+      .tip { stroke: #e00918; }
+    }
+  </style>
+  <g stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+    <path class="line" d="M17 7H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h3v5l6-5h5a3 3 0 0 0 3-3v-5"/>
+    <path class="tip" d="M15.5 16.5 26 6M20 4h8v8"/>
+  </g>
+</svg>
