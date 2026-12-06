@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://animenio.github.io/chat-exporter/sitemap.xml
